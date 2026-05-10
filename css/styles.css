@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000000;
+  overflow: hidden;
+  font-family: 'Arial Black', 'Impact', Arial, sans-serif;
+  color: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#gameContainer {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#gameCanvas {
+  display: block;
+  /* Scale canvas to fit window while preserving aspect ratio */
+  max-width: 100vw;
+  max-height: 100vh;
+  /* Keep crisp pixel art look */
+  image-rendering: auto;
+}
